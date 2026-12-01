@@ -1,0 +1,12 @@
+name = "prince-gully-cricket"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "prince-gully-cricket"
+database_id = "5b80bcff-c9aa-4c83-acfd-3aee50d67e65"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
